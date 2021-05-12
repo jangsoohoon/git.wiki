@@ -21,5 +21,11 @@ $ git remote add origin git@github.com:username/new_repo
 $ git push -u origin master
 ```
 
+### change the origin URL 
+```
+git remote set-url origin git@git.onyxinsight.com:reliability-platform/send-feedback-email.git
+```
+
+
 
 
